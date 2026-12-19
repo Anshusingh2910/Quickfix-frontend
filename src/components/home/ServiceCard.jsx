@@ -48,7 +48,7 @@ function ServiceSection() {
                 "Flat tyre assistance",
             ],
             buttonText: "Request Now",
-            link: "/services/emergency-repair",
+            link: "/booking/create",
             active: true,
         },
 
@@ -68,7 +68,7 @@ function ServiceSection() {
                 "Wheel alignment",
             ],
             buttonText: "Book Now",
-            link: "/services/tyre-wheel",
+            link: "/booking/create",
             active: true,
         },
 

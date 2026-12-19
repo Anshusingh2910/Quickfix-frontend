@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import {
     Car,
     Mail,
@@ -59,57 +60,51 @@ const Footer = () => {
                         <ul className="mt-6 space-y-4 text-sm">
 
                             <li>
-                                <a
-                                    href="/"
+                                <Link to="/"
                                     className="text-slate-400 transition hover:text-blue-400"
                                 >
                                     Home
-                                </a>
+                                </Link>
                             </li>
 
                             <li>
-                                <a
-                                    href="/about"
+                                <Link to="/about"
                                     className="text-slate-400 transition hover:text-blue-400"
                                 >
                                     About Us
-                                </a>
+                                </Link>
                             </li>
 
                             <li>
-                                <a
-                                    href="/services"
+                                <Link to="/services"
                                     className="text-slate-400 transition hover:text-blue-400"
                                 >
                                     Our Services
-                                </a>
+                                </Link>
                             </li>
 
                             <li>
-                                <a
-                                    href="/mechanics"
+                                <Link to="/mechanics"
                                     className="text-slate-400 transition hover:text-blue-400"
                                 >
                                     Find a Mechanic
-                                </a>
+                                </Link>
                             </li>
 
                             <li>
-                                <a
-                                    href="/become-mechanic"
+                                <Link to="/register"
                                     className="text-slate-400 transition hover:text-blue-400"
                                 >
                                     Become a Mechanic
-                                </a>
+                                </Link>
                             </li>
 
                             <li>
-                                <a
-                                    href="/contact"
+                                <Link to="/about"
                                     className="text-slate-400 transition hover:text-blue-400"
                                 >
                                     Contact Us
-                                </a>
+                                </Link>
                             </li>
 
                         </ul>
@@ -230,26 +225,23 @@ const Footer = () => {
 
                     <div className="flex flex-wrap gap-5">
 
-                        <a
-                            href="/privacy-policy"
+                        <Link to="/privacy-policy"
                             className="text-slate-500 transition hover:text-blue-400"
                         >
                             Privacy Policy
-                        </a>
+                        </Link>
 
-                        <a
-                            href="/terms"
+                        <Link to="/terms"
                             className="text-slate-500 transition hover:text-blue-400"
                         >
                             Terms & Conditions
-                        </a>
+                        </Link>
 
-                        <a
-                            href="/refund-policy"
+                        <Link to="/refund-policy"
                             className="text-slate-500 transition hover:text-blue-400"
                         >
                             Refund Policy
-                        </a>
+                        </Link>
 
                     </div>
 

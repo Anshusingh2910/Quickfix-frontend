@@ -135,6 +135,9 @@ function AppRoutes() {
                     <Route path="/ai-chat" element={<AIassistant />} />
                     <Route path="/mechanics/:mechanicId" element={<PublicMechanicProfile />} />
                     <Route path="/admin/login" element={<AdminLogin />} />
+                    <Route path="/privacy-policy" element={<ComingSoon title="Privacy Policy" />} />
+                    <Route path="/terms" element={<ComingSoon title="Terms & Conditions" />} />
+                    <Route path="/refund-policy" element={<ComingSoon title="Refund Policy" />} />
 
                     {/* =================================================
                         PROTECTED USER / MECHANIC PAGES

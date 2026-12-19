@@ -321,7 +321,7 @@ function Vehicles() {
 
             if (editingVehicle?._id) {
                 const response = await api.put(
-                    `/vehicles/update/${editingVehicle._id}`,
+                    `/vehicle/update/${editingVehicle._id}`,
                     vehicleData
                 );
 
@@ -455,7 +455,7 @@ function Vehicles() {
             setSuccess("");
 
             const response = await api.delete(
-                `/vehicles/delete/${vehicleId}`
+                `/vehicle/delete/${vehicleId}`
             );
 
             console.log(
