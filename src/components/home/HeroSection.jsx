@@ -187,7 +187,7 @@ function HeroSection() {
                 MECHANIC CARD
             ================================================= */}
 
-            <div className="absolute bottom-6 left-5 flex animate-[float_4s_ease-in-out_infinite] items-center gap-3 rounded-2xl border border-white/40 bg-white/95 p-3 shadow-2xl backdrop-blur-xl sm:bottom-8 sm:left-8">
+            <div className="absolute bottom-28 left-5 flex animate-[float_4s_ease-in-out_infinite] items-center gap-3 rounded-2xl border border-white/40 bg-white/95 p-3 shadow-2xl backdrop-blur-xl sm:bottom-28 sm:left-8">
 
               <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-50 text-blue-600">
                 <Wrench size={21} />
