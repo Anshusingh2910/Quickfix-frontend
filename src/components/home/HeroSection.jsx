@@ -237,7 +237,7 @@ function HeroSection() {
               BOTTOM FLOATING CARD
           ================================================= */}
 
-          <div className="absolute -bottom-5 left-6 animate-[float_3s_ease-in-out_infinite] rounded-2xl border border-slate-100 bg-white px-5 py-4 shadow-[0_20px_45px_rgba(15,23,42,0.12)] sm:left-10">
+          <div className="absolute -bottom-5 right-6 animate-[float_3s_ease-in-out_infinite] rounded-2xl border border-slate-100 bg-white px-5 py-4 shadow-[0_20px_45px_rgba(15,23,42,0.12)] sm:right-10">
 
             <div className="flex items-center gap-3">
 
