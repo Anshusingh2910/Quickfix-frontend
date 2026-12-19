@@ -102,3 +102,20 @@ img {
 .dark section, .dark main { background-color: transparent; }
 body { transition: background-color .25s ease, color .25s ease; }
 .dark [class*="bg-[#f"], .dark [class*="bg-[#e"] { background-color: #020617 !important; }
+/* ===== Dark contrast boost ===== */
+.dark body { background:#000000; color:#f8fafc; }
+.dark .bg-slate-50, .dark .bg-gray-50 { background-color:#000000 !important; }
+.dark .bg-white { background-color:#0b1220 !important; }
+.dark [class*="bg-[#f"], .dark [class*="bg-[#e"] { background-color:#000000 !important; }
+.dark .text-slate-900, .dark .text-gray-900, .dark .text-slate-800 { color:#ffffff !important; }
+.dark .text-slate-700, .dark .text-gray-700, .dark .text-slate-600 { color:#e2e8f0 !important; }
+.dark .text-slate-500, .dark .text-gray-500 { color:#cbd5e1 !important; }
+.dark .text-slate-400, .dark .text-gray-400 { color:#a8b6c8 !important; }
+.dark .text-blue-600, .dark .text-blue-700 { color:#60a5fa !important; }
+.dark .text-emerald-600, .dark .text-emerald-700 { color:#34d399 !important; }
+.dark .text-red-600, .dark .text-red-500 { color:#f87171 !important; }
+.dark .text-orange-600, .dark .text-violet-600, .dark .text-indigo-600 { color:#a5b4fc !important; }
+.dark .border-slate-200, .dark .border-slate-100, .dark .border-gray-200 { border-color:#263449 !important; }
+.dark .from-white, .dark .from-blue-50, .dark .from-slate-50 { --tw-gradient-from:#000000 !important; }
+.dark .via-white, .dark .via-slate-50 { --tw-gradient-via:#050b18 !important; }
+.dark .to-blue-50, .dark .to-indigo-50, .dark .to-white { --tw-gradient-to:#000000 !important; }
