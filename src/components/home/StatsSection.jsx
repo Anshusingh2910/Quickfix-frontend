@@ -190,7 +190,7 @@ function StatsSection() {
 
                   </div>
 
-                  <p className="mt-0.5 truncate text-xs font-semibold text-slate-300 sm:text-sm">
+                  <p className="mt-0.5 text-xs leading-tight font-semibold text-slate-300 sm:text-sm">
                     {stat.label}
                   </p>
 

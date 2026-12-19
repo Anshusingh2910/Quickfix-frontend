@@ -51,7 +51,7 @@ import Customers from "../pages/mechanic/Customer";
 
 function ScrollToTop() {
     const { pathname } = useLocation();
-    useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
+    useEffect(() => { window.scrollTo({top:0,left:0,behavior:"instant"}); const t=setTimeout(()=>window.scrollTo(0,0),50); return ()=>clearTimeout(t); }, [pathname]);
     return null;
 }
 

@@ -143,16 +143,16 @@ const Footer = () => {
                                 24/7 Roadside Assistance
                             </li>
 
-                            <li className="text-sm text-slate-500">
+                            <li className="flex items-center gap-2 text-sm text-slate-500">
                                 Battery Assistance
-                                <span className="ml-2 rounded-full bg-orange-500/10 px-2 py-1 text-[10px] text-orange-400">
+                                <span className="whitespace-nowrap rounded-full bg-orange-500/10 px-2 py-1 text-[10px] font-semibold text-orange-400">
                                     COMING SOON
                                 </span>
                             </li>
 
-                            <li className="text-sm text-slate-500">
+                            <li className="flex items-center gap-2 text-sm text-slate-500">
                                 Towing Assistance
-                                <span className="ml-2 rounded-full bg-orange-500/10 px-2 py-1 text-[10px] text-orange-400">
+                                <span className="whitespace-nowrap rounded-full bg-orange-500/10 px-2 py-1 text-[10px] font-semibold text-orange-400">
                                     COMING SOON
                                 </span>
                             </li>
@@ -167,25 +167,6 @@ const Footer = () => {
                         </h3>
 
                         <div className="mt-6 space-y-5">
-
-                            <div className="flex gap-3">
-                                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-600/10 text-blue-500">
-                                    <Phone size={17} />
-                                </div>
-
-                                <div>
-                                    <p className="text-xs text-slate-500">
-                                        Call us
-                                    </p>
-
-                                    <a
-                                        href="mailto:support@quickfix.com"
-                                        className="text-sm text-slate-300 hover:text-blue-400"
-                                    >
-                                        support@quickfix.com
-                                    </a>
-                                </div>
-                            </div>
 
                             <div className="flex gap-3">
                                 <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-600/10 text-blue-500">
@@ -227,7 +208,7 @@ const Footer = () => {
                         {/* Emergency Button */}
                         <button
                             type="button"
-                            className="mt-7 flex w-full items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold transition hover:bg-blue-700"
+                            className="mt-7 flex w-full items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-700"
                         >
                             Get Roadside Help
                             <ArrowRight size={17} />
