@@ -153,27 +153,27 @@ function Register() {
         );
     };
     const clearRegistrationSession = () => {
-        sessionStorage.removeItem("verificationToken");
-        sessionStorage.removeItem("mechanicVerificationToken");
-        sessionStorage.removeItem("pendingAuthRole");
-        sessionStorage.removeItem("pendingAuthEmail");
+        localStorage.removeItem("verificationToken");
+        localStorage.removeItem("mechanicVerificationToken");
+        localStorage.removeItem("pendingAuthRole");
+        localStorage.removeItem("pendingAuthEmail");
     };
     const saveVerificationSession = ({ token, role, email, }) => {
         clearRegistrationSession();
-        sessionStorage.setItem(
+        localStorage.setItem(
             "verificationToken",
             token
         );
-        sessionStorage.setItem(
+        localStorage.setItem(
             "pendingAuthRole",
             role
         );
-        sessionStorage.setItem(
+        localStorage.setItem(
             "pendingAuthEmail",
             email
         );
         if (role === "mechanic") {
-            sessionStorage.setItem(
+            localStorage.setItem(
                 "mechanicVerificationToken",
                 token
             );

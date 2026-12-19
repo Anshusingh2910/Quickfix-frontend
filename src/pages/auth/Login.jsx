@@ -165,33 +165,33 @@ function Login() {
       ...(user || {}),
       role,
     };
-    sessionStorage.setItem(
+    localStorage.setItem(
       "accessToken",
       accessToken
     );
 
     if (refreshToken) {
-      sessionStorage.setItem(
+      localStorage.setItem(
         "refreshToken",
         refreshToken
       );
     } else {
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "refreshToken"
       );
     }
 
-    sessionStorage.setItem(
+    localStorage.setItem(
       "authRole",
       role
     );
 
-    sessionStorage.setItem(
+    localStorage.setItem(
       "authUser",
       JSON.stringify(authUser)
     );
 
-    sessionStorage.setItem(
+    localStorage.setItem(
       "user",
       JSON.stringify(authUser)
     );
@@ -349,23 +349,23 @@ function Login() {
         response,
         role
       );
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "verificationToken"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "mechanicVerificationToken"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "pendingAuthRole"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "pendingAuthEmail"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "resetPasswordToken"
       );
       setSuccess(

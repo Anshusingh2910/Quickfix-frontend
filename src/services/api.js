@@ -4,7 +4,6 @@ const API_URL =
   import.meta.env.VITE_API_URL ||
   "https://quick-fix-1.onrender.com";
 
-console.log("🔥 API_URL:", API_URL);
 
 const api = axios.create({
   baseURL: API_URL,
@@ -13,21 +12,21 @@ const api = axios.create({
   },
 });
 const getAccessToken = () => {
-  return sessionStorage.getItem("accessToken");
+  return localStorage.getItem("accessToken");
 };
 
 const getRefreshToken = () => {
-  return sessionStorage.getItem("refreshToken");
+  return localStorage.getItem("refreshToken");
 };
 const getStoredUser = () => {
   try {
-    const authUser = sessionStorage.getItem("authUser");
+    const authUser = localStorage.getItem("authUser");
 
     if (authUser) {
       return JSON.parse(authUser);
     }
 
-    const user = sessionStorage.getItem("user");
+    const user = localStorage.getItem("user");
 
     if (user) {
       return JSON.parse(user);
@@ -45,7 +44,7 @@ const getStoredUser = () => {
 };
 const getUserRole = () => {
   const storedRole =
-    sessionStorage.getItem("authRole");
+    localStorage.getItem("authRole");
 
   if (
     storedRole === "user" ||
@@ -166,43 +165,43 @@ const onRefreshFailed = (error) => {
 };
 
 export const clearAuth = () => {
-  sessionStorage.removeItem(
+  localStorage.removeItem(
     "accessToken"
   );
 
-  sessionStorage.removeItem(
+  localStorage.removeItem(
     "refreshToken"
   );
 
-  sessionStorage.removeItem(
+  localStorage.removeItem(
     "authRole"
   );
 
-  sessionStorage.removeItem(
+  localStorage.removeItem(
     "authUser"
   );
 
-  sessionStorage.removeItem(
+  localStorage.removeItem(
     "user"
   );
 
-  sessionStorage.removeItem(
+  localStorage.removeItem(
     "verificationToken"
   );
 
-  sessionStorage.removeItem(
+  localStorage.removeItem(
     "mechanicVerificationToken"
   );
 
-  sessionStorage.removeItem(
+  localStorage.removeItem(
     "resetPasswordToken"
   );
 
-  sessionStorage.removeItem(
+  localStorage.removeItem(
     "pendingAuthRole"
   );
 
-  sessionStorage.removeItem(
+  localStorage.removeItem(
     "pendingAuthEmail"
   );
 
@@ -337,13 +336,13 @@ api.interceptors.response.use(
           "New access token was not received from server."
         );
       }
-      sessionStorage.setItem(
+      localStorage.setItem(
         "accessToken",
         newAccessToken
       );
 
       if (newRefreshToken) {
-        sessionStorage.setItem(
+        localStorage.setItem(
           "refreshToken",
           newRefreshToken
         );

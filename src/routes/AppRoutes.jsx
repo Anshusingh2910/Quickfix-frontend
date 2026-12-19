@@ -1,4 +1,5 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Link, useLocation } from "react-router-dom";
+import { useEffect } from "react";
 
 // Layouts
 import Layout from "../layouts/layout";
@@ -11,6 +12,11 @@ import Services from "../pages/user/Services";
 import AIassistant from "../pages/user/AIassistant";
 import About from "../pages/user/About";
 import Mechanics from "../pages/user/Mechanic";
+import PublicMechanicProfile from "../pages/user/MechanicProfile";
+import Notifications from "../pages/user/Notifications";
+import AdminLogin from "../pages/admin/AdminLogin";
+import AdminDashboard from "../pages/admin/AdminDashboard";
+import ThemeToggle from "../components/common/ThemeToggle";
 
 // Auth Pages
 import Login from "../pages/auth/Login";
@@ -43,6 +49,22 @@ import Customers from "../pages/mechanic/Customer";
 // 404
 // =====================================================
 
+function ScrollToTop() {
+    const { pathname } = useLocation();
+    useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
+    return null;
+}
+
+function ComingSoon({ title }) {
+    return (
+        <div className="mx-auto max-w-3xl px-4 py-20 text-center">
+            <h1 className="text-3xl font-black text-slate-900">{title}</h1>
+            <p className="mt-3 text-slate-500">Ye feature jald aa raha hai.</p>
+            <Link to="/" className="mt-6 inline-block rounded-xl bg-blue-600 px-6 py-3 font-semibold text-white">Home par jao</Link>
+        </div>
+    );
+}
+
 function NotFound() {
     return (
         <div className="flex min-h-screen items-center justify-center bg-slate-50 px-4">
@@ -54,6 +76,9 @@ function NotFound() {
                 <p className="mt-3 text-slate-500">
                     Page not found
                 </p>
+                <Link to="/" className="mt-6 inline-block rounded-xl bg-blue-600 px-6 py-3 font-semibold text-white">
+                    Home par jao
+                </Link>
             </div>
         </div>
     );
@@ -66,6 +91,8 @@ function NotFound() {
 function AppRoutes() {
     return (
         <BrowserRouter basename="/Quickfix-frontend">
+            <ScrollToTop />
+            <ThemeToggle />
             <Routes>
 
                 {/* =================================================
@@ -104,6 +131,10 @@ function AppRoutes() {
                         path="/about"
                         element={<About />}
                     />
+
+                    <Route path="/ai-chat" element={<AIassistant />} />
+                    <Route path="/mechanics/:mechanicId" element={<PublicMechanicProfile />} />
+                    <Route path="/admin/login" element={<AdminLogin />} />
 
                     {/* =================================================
                         PROTECTED USER / MECHANIC PAGES
@@ -162,6 +193,11 @@ function AppRoutes() {
                             path="/vehicles/add"
                             element={<AddVehicle />}
                         />
+
+                        <Route path="/notifications" element={<Notifications />} />
+                        <Route path="/wallet" element={<ComingSoon title="Wallet" />} />
+                        <Route path="/offers" element={<ComingSoon title="Offers" />} />
+                        <Route path="/admin/dashboard" element={<AdminDashboard />} />
 
                         {/* =================================================
                             MECHANIC

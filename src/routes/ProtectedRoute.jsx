@@ -4,10 +4,10 @@ function ProtectedRoute() {
     const location = useLocation();
 
     const accessToken =
-        sessionStorage.getItem("accessToken");
+        localStorage.getItem("accessToken");
 
     const token =
-        sessionStorage.getItem("token");
+        localStorage.getItem("token");
 
     const isAuthenticated =
         Boolean(accessToken || token);

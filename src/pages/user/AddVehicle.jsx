@@ -197,9 +197,9 @@ function AddVehicle() {
 
             // Token expired / unauthorized
             if (error?.response?.status === 401) {
-                sessionStorage.removeItem("accessToken");
-                sessionStorage.removeItem("user");
-                sessionStorage.removeItem("role");
+                localStorage.removeItem("accessToken");
+                localStorage.removeItem("user");
+                localStorage.removeItem("role");
 
                 setError(
                     "Your session has expired. Please login again."

@@ -79,7 +79,7 @@ function VerifyOTP() {
       location.state?.flow ===
         "forgot-password" ||
       Boolean(
-        sessionStorage.getItem(
+        localStorage.getItem(
           "passwordResetToken"
         )
       )
@@ -96,11 +96,11 @@ function VerifyOTP() {
 
     const role = forgot
       ? location.state?.role ||
-        sessionStorage.getItem(
+        localStorage.getItem(
           "passwordResetRole"
         )
       : location.state?.role ||
-        sessionStorage.getItem(
+        localStorage.getItem(
           "pendingAuthRole"
         );
 
@@ -124,12 +124,12 @@ function VerifyOTP() {
 
     return forgot
       ? location.state?.email ||
-          sessionStorage.getItem(
+          localStorage.getItem(
             "passwordResetEmail"
           ) ||
           ""
       : location.state?.email ||
-          sessionStorage.getItem(
+          localStorage.getItem(
             "pendingAuthEmail"
           ) ||
           "";
@@ -146,7 +146,7 @@ function VerifyOTP() {
     if (forgot) {
       return (
         location.state?.resetToken ||
-        sessionStorage.getItem(
+        localStorage.getItem(
           "passwordResetToken"
         ) ||
         ""
@@ -155,7 +155,7 @@ function VerifyOTP() {
 
     return (
       location.state?.verificationToken ||
-      sessionStorage.getItem(
+      localStorage.getItem(
         "verificationToken"
       ) ||
       ""
@@ -461,32 +461,32 @@ function VerifyOTP() {
       // =================================================
 
       if (forgot) {
-        sessionStorage.setItem(
+        localStorage.setItem(
           "passwordResetToken",
           token
         );
 
-        sessionStorage.setItem(
+        localStorage.setItem(
           "passwordResetRole",
           role
         );
 
-        sessionStorage.setItem(
+        localStorage.setItem(
           "passwordResetEmail",
           email
         );
 
         // Registration session clear
 
-        sessionStorage.removeItem(
+        localStorage.removeItem(
           "verificationToken"
         );
 
-        sessionStorage.removeItem(
+        localStorage.removeItem(
           "pendingAuthRole"
         );
 
-        sessionStorage.removeItem(
+        localStorage.removeItem(
           "pendingAuthEmail"
         );
 
@@ -527,15 +527,15 @@ function VerifyOTP() {
           } account verified successfully.`
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "verificationToken"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "pendingAuthRole"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "pendingAuthEmail"
       );
 
@@ -634,7 +634,7 @@ function VerifyOTP() {
         null;
 
       if (newToken) {
-        sessionStorage.setItem(
+        localStorage.setItem(
           "verificationToken",
           newToken
         );

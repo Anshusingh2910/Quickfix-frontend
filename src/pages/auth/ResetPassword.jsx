@@ -61,20 +61,20 @@ function ResetPassword() {
 
     const email =
         location.state?.email ||
-        sessionStorage.getItem(
+        localStorage.getItem(
             "passwordResetEmail"
         ) ||
         "";
 
     const role =
         location.state?.role ||
-        sessionStorage.getItem(
+        localStorage.getItem(
             "passwordResetRole"
         ) ||
         "";
 
     const resetToken =
-        sessionStorage.getItem(
+        localStorage.getItem(
             "passwordResetToken"
         );
 
@@ -262,15 +262,15 @@ function ResetPassword() {
             // CLEAR RESET SESSION
             // =================================================
 
-            sessionStorage.removeItem(
+            localStorage.removeItem(
                 "passwordResetToken"
             );
 
-            sessionStorage.removeItem(
+            localStorage.removeItem(
                 "passwordResetRole"
             );
 
-            sessionStorage.removeItem(
+            localStorage.removeItem(
                 "passwordResetEmail"
             );
 

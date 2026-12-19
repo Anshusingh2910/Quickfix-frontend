@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap");
 @import "tailwindcss";
 
 *,
@@ -10,7 +11,7 @@ body {
     min-height: 100vh;
     background: #f8fafc;
     color: #111827;
-    font-family: Arial, sans-serif;
+    font-family: Inter, Arial, sans-serif;
 }
 
 button,
@@ -51,8 +52,8 @@ img {
 
 @keyframes fadeInLeft {
   from {
-    opacity: 0;
-    transform: translateX(-30px);
+    opacity: 0.35;
+    transform: translateX(-12px);
   }
 
   to {
@@ -60,3 +61,19 @@ img {
     transform: translateX(0);
   }
 }
+/* ===== QuickFix Dark Theme ===== */
+.dark body { background: #020617; color: #e2e8f0; }
+.dark .bg-white { background-color: #0f172a !important; }
+.dark .bg-slate-50, .dark .bg-gray-50 { background-color: #020617 !important; }
+.dark .bg-slate-100, .dark .bg-gray-100 { background-color: #1e293b !important; }
+.dark .bg-blue-50 { background-color: #172554 !important; }
+.dark .bg-emerald-50 { background-color: #022c22 !important; }
+.dark .bg-red-50 { background-color: #450a0a !important; }
+.dark .bg-amber-50 { background-color: #451a03 !important; }
+.dark .text-slate-900, .dark .text-gray-900, .dark .text-slate-800, .dark .text-gray-800 { color: #f1f5f9 !important; }
+.dark .text-slate-700, .dark .text-gray-700, .dark .text-slate-600, .dark .text-gray-600 { color: #cbd5e1 !important; }
+.dark .text-slate-500, .dark .text-gray-500, .dark .text-slate-400, .dark .text-gray-400 { color: #94a3b8 !important; }
+.dark .border-slate-200, .dark .border-gray-200, .dark .border-slate-100, .dark .border-gray-100 { border-color: #1e293b !important; }
+.dark input, .dark textarea, .dark select { background-color: #0f172a; color: #f1f5f9; }
+.dark input::placeholder, .dark textarea::placeholder { color: #64748b; }
+.dark .shadow-sm, .dark .shadow-lg { box-shadow: 0 4px 24px rgba(0,0,0,.5) !important; }

@@ -39,14 +39,14 @@ function Navbar() {
   const getStoredUser = () => {
     try {
       const authUser =
-        sessionStorage.getItem("authUser");
+        localStorage.getItem("authUser");
 
       if (authUser) {
         return JSON.parse(authUser);
       }
 
       const user =
-        sessionStorage.getItem("user");
+        localStorage.getItem("user");
 
       if (user) {
         return JSON.parse(user);
@@ -64,7 +64,7 @@ function Navbar() {
   };
   const getStoredRole = () => {
     const authRole =
-      sessionStorage.getItem("authRole");
+      localStorage.getItem("authRole");
 
     if (
       authRole === "user" ||
@@ -89,7 +89,7 @@ function Navbar() {
   };
   const checkAuth = () => {
     const accessToken =
-      sessionStorage.getItem(
+      localStorage.getItem(
         "accessToken"
       );
 
@@ -244,7 +244,7 @@ function Navbar() {
     },
     {
       name: "AI Assistant",
-      path: "/ai-chat",
+      path: "/AIassistant",
     },
     {
       name: "About Us",
@@ -293,42 +293,42 @@ function Navbar() {
           error?.message
         );
       }
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "accessToken"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "refreshToken"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "authRole"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "authUser"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "user"
       );
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "verificationToken"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "mechanicVerificationToken"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "pendingAuthRole"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "pendingAuthEmail"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "resetPasswordToken"
       );
       setAuth({
@@ -353,23 +353,23 @@ function Navbar() {
         "LOGOUT ERROR:",
         error
       );
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "accessToken"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "refreshToken"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "authRole"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "authUser"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "user"
       );
 

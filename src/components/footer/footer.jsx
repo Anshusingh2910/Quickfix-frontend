@@ -179,10 +179,10 @@ const Footer = () => {
                                     </p>
 
                                     <a
-                                        href="tel:+919999999999"
+                                        href="mailto:support@quickfix.com"
                                         className="text-sm text-slate-300 hover:text-blue-400"
                                     >
-                                        +91 99999 99999
+                                        support@quickfix.com
                                     </a>
                                 </div>
                             </div>

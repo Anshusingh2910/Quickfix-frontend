@@ -125,28 +125,28 @@ function ForgotPassword() {
       // CLEAR OLD PASSWORD RESET SESSION
       // ===================================================
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "passwordResetToken"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "passwordResetRole"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "passwordResetEmail"
       );
 
       // Registration session should not interfere
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "verificationToken"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "pendingAuthRole"
       );
 
-      sessionStorage.removeItem(
+      localStorage.removeItem(
         "pendingAuthEmail"
       );
 
@@ -211,17 +211,17 @@ function ForgotPassword() {
       // SAVE PASSWORD RESET SESSION
       // ===================================================
 
-      sessionStorage.setItem(
+      localStorage.setItem(
         "passwordResetToken",
         resetToken
       );
 
-      sessionStorage.setItem(
+      localStorage.setItem(
         "passwordResetRole",
         expectedRole
       );
 
-      sessionStorage.setItem(
+      localStorage.setItem(
         "passwordResetEmail",
         normalizedEmail
       );

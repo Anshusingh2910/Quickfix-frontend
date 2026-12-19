@@ -54,7 +54,7 @@ function UserDashboard() {
             // =================================================
 
             const role =
-                sessionStorage.getItem(
+                localStorage.getItem(
                     "authRole"
                 );
 
@@ -130,14 +130,14 @@ function UserDashboard() {
 
             setUser(finalUser);
 
-            sessionStorage.setItem(
+            localStorage.setItem(
                 "authUser",
                 JSON.stringify(
                     finalUser
                 )
             );
 
-            sessionStorage.setItem(
+            localStorage.setItem(
                 "user",
                 JSON.stringify(
                     finalUser
@@ -172,7 +172,7 @@ function UserDashboard() {
             // to stored user dikhao
             try {
                 const stored =
-                    sessionStorage.getItem(
+                    localStorage.getItem(
                         "authUser"
                     );
 
